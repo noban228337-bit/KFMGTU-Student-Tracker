@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="248" viewBox="0 0 1280 248" role="img" aria-label="BMSTU Student Tracker &amp; Report Generator">
+  <!-- Crisp off-white technical editorial paper background -->
+  <rect width="1280" height="248" rx="6" fill="#f6f8fa"/>
+  <rect x="0.5" y="0.5" width="1279" height="247" rx="6" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Subtle top hairline in classic academic navy -->
+  <path d="M 6 0.5 H 1274 A 5.5 5.5 0 0 1 1279.5 6 V 7 H 0.5 V 6 A 5.5 5.5 0 0 1 6 0.5 Z" fill="#1b3a6b"/>
+
+  <!-- Main Typography -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif">
+    <!-- Top metadata line -->
+    <text x="52" y="48" fill="#57606a" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.2">BMSTU / KALUGA BRANCH  ·  RELEASE v2.0  ·  MIT LICENSE</text>
+
+    <!-- Main Title -->
+    <text x="52" y="100" fill="#1f2328" font-size="38" font-weight="800" letter-spacing="-0.5">BMSTU Student Tracker &amp; Report Generator</text>
+
+    <!-- Subtitle -->
+    <text x="52" y="132" fill="#424a53" font-size="16" font-weight="400">Мониторинг Moodle и ЛКС, локальный матчинг учебных работ, сборка отчётов DOCX / PDF и Telegram-бот.</text>
+
+    <!-- Clean divider -->
+    <line x1="52" y1="164" x2="1228" y2="164" stroke="#d8dee4" stroke-width="1"/>
+
+    <!-- Minimalist bottom metadata strip -->
+    <g font-family="'Consolas', 'JetBrains Mono', monospace" font-size="12.5" fill="#1b3a6b" font-weight="600">
+      <text x="52"  y="196">01  SSO / MOODLE / ЛКС</text>
+      <text x="348" y="196">02  GUI / CLI / TELEGRAM</text>
+      <text x="668" y="196">03  DOCX / PDF / ZIP</text>
+      <text x="952" y="196">04  DPAPI VAULT &amp; BACKUP</text>
+    </g>
+
+    <g font-size="12.5" fill="#57606a">
+      <text x="52"  y="218">Параллельный парсинг и БРС</text>
+      <text x="348" y="218">CustomTkinter · Rich · aiogram 3</text>
+      <text x="668" y="218">Титульник по ГОСТ и листинги</text>
+      <text x="952" y="218">Шифрование и ротация снимков</text>
+    </g>
+  </g>
+</svg>

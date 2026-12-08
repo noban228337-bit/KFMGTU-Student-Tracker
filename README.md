@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="BMSTU Student Tracker &amp; Report Generator" width="100%" />
+  <img src="assets/header.svg" alt="BMSTU Student Tracker &amp; Report Generator" width="100%" />
 </p>
 
 # BMSTU Student Tracker & Report Generator
