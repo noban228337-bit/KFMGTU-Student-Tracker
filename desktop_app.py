@@ -161,12 +161,25 @@ class SmoothScrollController:
             self.canvas.yview("moveto", val)
         self.canvas.update_idletasks()
 
+    def _is_widget_inside_canvas(self, widget) -> bool:
+        for attr in ("check_if_master_is_canvas", "_check_if_master_is_canvas"):
+            fn = getattr(self.sf, attr, None)
+            if callable(fn):
+                return bool(fn(widget))
+        cur = widget
+        while cur is not None:
+            if cur is self.canvas:
+                return True
+            cur = getattr(cur, "master", None)
+        return False
+
     def _custom_mouse_wheel(self, event):
-        if self.sf.check_if_master_is_canvas(event.widget):
+        if self._is_widget_inside_canvas(event.widget):
+            shift_pressed = bool(getattr(self.sf, "_shift_pressed", False))
             if sys.platform.startswith("win"):
                 # На Windows один щелчок колесика равен 120; комфортный шаг без рывков:
                 units = -int(event.delta / 4)
-                if self.sf._shift_pressed:
+                if shift_pressed:
                     if self.canvas.xview() != (0.0, 1.0):
                         self.canvas.xview("scroll", units, "units")
                         self.canvas.update_idletasks()
