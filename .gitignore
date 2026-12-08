@@ -1,0 +1,47 @@
+# Credentials & Secrets (Windows DPAPI Vault used for secure storage)
+.env
+keyyys/
+
+# Personal student data & caches
+data/
+session.json
+cache/
+logs/
+*.log
+
+# PyInstaller & Build artifacts
+build/
+dist/
+dist_release/
+*.exe
+temp_console_output.png
+
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Reference authentic reports
+2проверка/
+
+# Nested git submodules / agent configs
+agentscope/
+agentscope-skills/
+.agents/
+
+# Temporary test media files
+tst/
+*.mp4
+*.mkv
+*.avi
+
+# Internal research scripts, report dumps, encrypted containers & internal plans
+scripts/
+*.7z
+*.zip
+*.bin
+*_PLAN.md
+PLAN.md
+
