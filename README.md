@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/cover.svg" alt="BMSTU Student Tracker &amp; Report Generator" width="100%" />
+  <img src="assets/banner.svg" alt="BMSTU Student Tracker &amp; Report Generator" width="100%" />
 </p>
 
 # BMSTU Student Tracker & Report Generator
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Platform Windows / Cross-platform Core](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Linux%20Core-0078D6)
-![GUI CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-1f6feb)
-![License MIT](https://img.shields.io/badge/License-MIT-2ea44f)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-1c2128?style=flat-square&logo=python&logoColor=c9d1d9)
+![Platform Windows / Cross-platform Core](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20Core-1c2128?style=flat-square)
+![GUI CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-1c2128?style=flat-square)
+![License MIT](https://img.shields.io/badge/License-MIT-1c2128?style=flat-square)
 
 Автоматизированная система мониторинга учебного портала КФ МГТУ им. Н.Э. Баумана (`e-learning.bmstu.ru` и `lks.bmstu.ru`), интеллектуального сопоставления заданий с локальными проектами студента, генерации отчётов по стандартам кафедры (DOCX / PDF) и резервного копирования учебных работ.
 
